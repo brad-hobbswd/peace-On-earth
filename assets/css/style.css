@@ -25,3 +25,20 @@
  .hero-actions{flex-direction:column;gap:10px}
  .hero-actions .button{width:min(260px,100%);text-align:center}
 }
+
+/* Final homepage hero sizing and orientation correction. */
+.hero.hero-image{height:auto!important;min-height:0!important;display:block;overflow:hidden}
+.hero.hero-image .hero-banner{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+.hero.hero-image .hero-actions{box-sizing:border-box}
+@media (orientation:portrait){
+ .hero.hero-image{display:flex;flex-direction:column;align-items:stretch;min-height:0!important;height:auto!important}
+ .hero.hero-image .hero-actions{position:static!important;inset:auto!important;transform:none!important;width:100%;min-height:0;margin:0;padding:18px 16px 22px;display:flex;justify-content:center;align-items:center;gap:12px;background:#071426}
+}
+@media (orientation:landscape){
+ .hero.hero-image{display:block;min-height:0!important;height:auto!important}
+ .hero.hero-image .hero-actions{position:absolute!important;left:0;right:0;bottom:18px;display:flex;justify-content:center}
+}
+@media (max-width:520px) and (orientation:portrait){
+ .hero.hero-image .hero-actions{flex-direction:column;gap:10px}
+ .hero.hero-image .hero-actions .button{width:min(260px,100%);text-align:center}
+}
