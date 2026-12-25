@@ -276,3 +276,47 @@
     font-size:11px;
   }
 }
+
+
+/* Mobile landscape: keep calls to action below the artwork, not over the author line. */
+@media (orientation:landscape) and (max-height:700px) and (pointer:coarse){
+  .hero.hero-image{
+    display:flex!important;
+    flex-direction:column;
+    align-items:stretch;
+    height:auto!important;
+    min-height:0!important;
+    max-height:none!important;
+    overflow:visible!important;
+  }
+  .hero.hero-image .hero-banner{
+    display:block;
+    width:100%;
+    height:auto!important;
+    max-height:none!important;
+    object-fit:contain;
+  }
+  .hero.hero-image .hero-actions{
+    position:static!important;
+    inset:auto!important;
+    transform:none!important;
+    width:100%;
+    display:flex!important;
+    flex-flow:row wrap;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+    margin:0;
+    padding:16px 18px 22px;
+    background:#071426;
+  }
+  .hero.hero-image .hero-actions .button{
+    flex:0 1 210px;
+    min-width:0;
+    margin:0;
+    padding:11px 18px;
+    font-size:11px;
+    line-height:1.35;
+    text-align:center;
+  }
+}
