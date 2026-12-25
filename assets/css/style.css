@@ -320,3 +320,51 @@
     text-align:center;
   }
 }
+
+
+/* Mobile landscape: compact buttons sit over the lower edge of the banner artwork. */
+@media (orientation:landscape) and (max-height:700px) and (pointer:coarse){
+  .hero.hero-image{
+    display:block!important;
+    position:relative!important;
+    height:auto!important;
+    min-height:0!important;
+    max-height:none!important;
+    overflow:hidden!important;
+  }
+  .hero.hero-image .hero-banner{
+    display:block;
+    width:100%;
+    height:auto!important;
+    max-height:none!important;
+    object-fit:contain;
+  }
+  .hero.hero-image .hero-actions{
+    position:absolute!important;
+    left:0!important;
+    right:0!important;
+    bottom:10px!important;
+    inset-inline:0!important;
+    transform:none!important;
+    width:100%;
+    display:flex!important;
+    flex-flow:row nowrap!important;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+    margin:0;
+    padding:0 10px;
+    background:transparent!important;
+  }
+  .hero.hero-image .hero-actions .button{
+    flex:0 1 auto;
+    width:auto;
+    min-width:0;
+    margin:0;
+    padding:7px 12px;
+    font-size:9px;
+    line-height:1.2;
+    letter-spacing:.07em;
+    white-space:nowrap;
+  }
+}
