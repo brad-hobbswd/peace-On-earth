@@ -87,3 +87,17 @@
 .reader .reader-nav{
  border-top-color:#cdbb9e;
 }
+
+/* Homepage banner calls to action: slightly smaller and lower in the artwork. */
+@media (orientation:landscape){
+ .hero.hero-image .hero-actions{
+  bottom:8px!important;
+  gap:10px;
+ }
+ .hero.hero-image .hero-actions .button{
+  padding:9px 18px;
+  font-size:10px;
+  letter-spacing:.09em;
+  min-height:0;
+ }
+}
