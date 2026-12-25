@@ -101,3 +101,6 @@
   min-height:0;
  }
 }
+
+/* Improve small section labels on parchment backgrounds, including the homepage book feature. */
+.paper-section .eyebrow{color:#98702f!important}
