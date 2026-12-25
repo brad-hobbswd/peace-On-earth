@@ -142,3 +142,24 @@
 .footer-bottom{max-width:1180px;margin:0 auto;padding-top:20px;border-top:1px solid rgba(255,255,255,.13);display:flex;justify-content:space-between;align-items:center;gap:16px;color:#98a4b3;font-size:13px;letter-spacing:.025em}
 @media(max-width:800px){.footer-shell{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 26px}.footer-brand{grid-column:1/-1;max-width:500px}}
 @media(max-width:520px){.site-footer{padding:44px 22px 20px}.footer-shell{grid-template-columns:1fr 1fr;gap:30px 18px;padding-bottom:30px}.footer-brand{grid-column:1/-1}.footer-bottom{align-items:flex-start;flex-direction:column;gap:8px}.footer-title{font-size:17px}.footer-column a{font-size:14px}}
+
+/* Desktop homepage banner: restrained height, full image visible, mobile untouched. */
+@media (min-width: 801px){
+ .hero.hero-image{
+  width:100%;
+  max-height:470px;
+  min-height:0!important;
+  overflow:hidden;
+  position:relative;
+ }
+ .hero.hero-image .hero-banner{
+  width:100%;
+  height:auto;
+  max-height:470px;
+  object-fit:contain;
+  object-position:center;
+ }
+ .hero.hero-image .hero-actions{
+  bottom:10px!important;
+ }
+}
