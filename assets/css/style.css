@@ -104,3 +104,15 @@
 
 /* Improve small section labels on parchment backgrounds, including the homepage book feature. */
 .paper-section .eyebrow{color:#98702f!important}
+
+/* Four-part book contents structure */
+.part-heading{
+ grid-column:1/-1;
+ margin:48px 0 2px;
+ padding:24px 0 18px;
+ border-top:1px solid #cdbb9e;
+}
+.part-heading:first-of-type{margin-top:22px}
+.part-heading .eyebrow{color:#98702f!important;margin-bottom:8px}
+.part-heading h2{color:#172b43;margin:0 0 8px;font-size:clamp(27px,3vw,38px)}
+.part-heading p{color:#394454;margin:0;max-width:760px;line-height:1.65}
