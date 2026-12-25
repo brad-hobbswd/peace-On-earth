@@ -443,3 +443,15 @@
     letter-spacing:.07em;
   }
 }
+
+
+/* Fine vertical adjustment: lift banner buttons for more balanced spacing. */
+@media (min-width:1101px){
+  .hero.hero-image .hero-actions{bottom:44px!important}
+}
+@media (min-width:601px) and (max-width:1100px) and (pointer:coarse){
+  .hero.hero-image .hero-actions{bottom:4%!important}
+}
+@media (orientation:landscape) and (max-height:700px) and (pointer:coarse) and (max-width:600px){
+  .hero.hero-image .hero-actions{bottom:18px!important}
+}
