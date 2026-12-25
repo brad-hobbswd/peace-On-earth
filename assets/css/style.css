@@ -163,3 +163,15 @@
   bottom:10px!important;
  }
 }
+
+
+/* Desktop homepage hero buttons: increase size and readability. */
+@media (min-width:801px){
+ .hero.hero-image .hero-actions{gap:14px}
+ .hero.hero-image .hero-actions .button{
+  padding:12px 24px;
+  font-size:12px;
+  letter-spacing:.1em;
+  min-height:0;
+ }
+}
