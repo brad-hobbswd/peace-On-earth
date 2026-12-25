@@ -116,3 +116,14 @@
 .part-heading .eyebrow{color:#98702f!important;margin-bottom:8px}
 .part-heading h2{color:#172b43;margin:0 0 8px;font-size:clamp(27px,3vw,38px)}
 .part-heading p{color:#394454;margin:0;max-width:760px;line-height:1.65}
+
+/* Ensure part headings and descriptions remain readable on the midnight contents background. */
+.section .part-heading .eyebrow{
+ color:#d9ad58!important;
+}
+.section .part-heading h2{
+ color:#f0d79c!important;
+}
+.section .part-heading p{
+ color:#d4cbbb!important;
+}
