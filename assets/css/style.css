@@ -58,3 +58,15 @@
 @media(max-width:800px){
  .book-cover-large{padding:8px;border-color:#b78a43}
 }
+
+/* Reader subtitle contrast: keep the chapter heading distinct from body copy. */
+.reader .reader-inner > .lead{
+ color:#76552b!important;
+ font-size:clamp(21px,2.4vw,25px);
+ font-weight:600;
+ line-height:1.5;
+ margin:34px 0 48px;
+}
+@media(max-width:520px){
+ .reader .reader-inner > .lead{margin:30px 0 42px;font-size:22px}
+}
