@@ -70,3 +70,20 @@
 @media(max-width:520px){
  .reader .reader-inner > .lead{margin:30px 0 42px;font-size:22px}
 }
+
+/* High-contrast navigation links on the parchment reading pages. */
+.reader .reader-nav a.text-link{
+ color:#79572b!important;
+ font-weight:600;
+ opacity:1;
+ text-decoration:none;
+}
+.reader .reader-nav a.text-link:hover,
+.reader .reader-nav a.text-link:focus-visible{
+ color:#172b43!important;
+ text-decoration:underline;
+ text-underline-offset:5px;
+}
+.reader .reader-nav{
+ border-top-color:#cdbb9e;
+}
