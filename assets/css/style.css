@@ -147,7 +147,7 @@
 @media (min-width: 801px){
  .hero.hero-image{
   width:100%;
-  max-height:470px;
+  max-height:520px;
   min-height:0!important;
   overflow:hidden;
   position:relative;
@@ -155,7 +155,7 @@
  .hero.hero-image .hero-banner{
   width:100%;
   height:auto;
-  max-height:470px;
+  max-height:520px;
   object-fit:contain;
   object-position:center;
  }
