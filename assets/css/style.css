@@ -178,3 +178,101 @@
   min-height:0;
  }
 }
+
+
+/* Responsive homepage banner actions: desktop overlay, mobile below artwork. */
+.hero.hero-image .hero-actions{
+  box-sizing:border-box;
+  z-index:3;
+}
+@media (min-width:801px){
+  .hero.hero-image{
+    position:relative;
+    height:auto!important;
+    min-height:0!important;
+    max-height:560px;
+    overflow:hidden;
+  }
+  .hero.hero-image .hero-banner{
+    display:block;
+    width:100%;
+    height:auto;
+    max-height:560px;
+    object-fit:contain;
+    object-position:center;
+  }
+  .hero.hero-image .hero-actions{
+    position:absolute!important;
+    left:0;
+    right:0;
+    bottom:clamp(18px,3vw,38px)!important;
+    display:flex;
+    flex-flow:row wrap;
+    justify-content:center;
+    align-items:center;
+    gap:14px;
+    padding:0 24px;
+  }
+  .hero.hero-image .hero-actions .button{
+    min-width:168px;
+    margin:0;
+    padding:12px 22px;
+    font-size:12px;
+    line-height:1.35;
+    text-align:center;
+    white-space:normal;
+  }
+}
+@media (max-width:800px){
+  .hero.hero-image{
+    display:flex!important;
+    flex-direction:column;
+    align-items:stretch;
+    height:auto!important;
+    min-height:0!important;
+    max-height:none;
+    overflow:visible;
+  }
+  .hero.hero-image .hero-banner{
+    display:block;
+    width:100%;
+    height:auto;
+    max-height:none;
+    object-fit:contain;
+  }
+  .hero.hero-image .hero-actions{
+    position:static!important;
+    inset:auto!important;
+    transform:none!important;
+    width:100%;
+    display:flex;
+    flex-flow:row wrap;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+    margin:0;
+    padding:20px 18px 24px;
+    background:#071426;
+  }
+  .hero.hero-image .hero-actions .button{
+    flex:0 1 210px;
+    min-width:0;
+    margin:0;
+    padding:12px 16px;
+    text-align:center;
+    line-height:1.4;
+  }
+}
+@media (max-width:520px){
+  .hero.hero-image .hero-actions{
+    flex-direction:column;
+    gap:10px;
+    padding:18px 20px 22px;
+  }
+  .hero.hero-image .hero-actions .button{
+    width:min(280px,100%);
+    flex:0 0 auto;
+    padding:13px 18px;
+    font-size:11px;
+  }
+}
