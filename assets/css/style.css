@@ -127,3 +127,18 @@
 .section .part-heading p{
  color:#d4cbbb!important;
 }
+
+/* Unified Peace on Earth publication footer */
+.site-footer{background:linear-gradient(145deg,#071426 0%,#030a14 100%);border-top:1px solid rgba(214,174,99,.55);padding:58px 28px 22px;color:#d9d1c3}
+.footer-shell{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(230px,1.7fr) repeat(3,minmax(135px,1fr));gap:42px;padding-bottom:42px}
+.footer-brand{max-width:360px}
+.footer-title{display:inline-block;color:#f0d79c;font:500 19px var(--display);letter-spacing:.18em;text-decoration:none}
+.footer-tagline{color:#e4d5b8;font:italic 18px var(--serif);line-height:1.5;margin:17px 0 10px}
+.footer-note{color:#aeb8c5;font-size:14px;line-height:1.8;max-width:330px;margin:0}
+.footer-column{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.footer-column h2{color:#d8ad62;font:500 12px var(--display);letter-spacing:.18em;text-transform:uppercase;margin:4px 0 8px}
+.footer-column a{color:#d7d0c3;font-size:15px;text-decoration:none;transition:color .2s ease}
+.footer-column a:hover,.footer-column a:focus-visible{color:#f0d79c;text-decoration:underline;text-underline-offset:4px}
+.footer-bottom{max-width:1180px;margin:0 auto;padding-top:20px;border-top:1px solid rgba(255,255,255,.13);display:flex;justify-content:space-between;align-items:center;gap:16px;color:#98a4b3;font-size:13px;letter-spacing:.025em}
+@media(max-width:800px){.footer-shell{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 26px}.footer-brand{grid-column:1/-1;max-width:500px}}
+@media(max-width:520px){.site-footer{padding:44px 22px 20px}.footer-shell{grid-template-columns:1fr 1fr;gap:30px 18px;padding-bottom:30px}.footer-brand{grid-column:1/-1}.footer-bottom{align-items:flex-start;flex-direction:column;gap:8px}.footer-title{font-size:17px}.footer-column a{font-size:14px}}
